@@ -1,0 +1,7 @@
+{{ define "main" }}
+<article>
+  <h1>{{ .Title }}</h1>
+  {{ with .Date }}<p class="meta">发布于 {{ .Format "2006-01-02" }}{{ with $.Lastmod }} · 更新于 {{ .Format "2006-01-02" }}{{ end }}</p>{{ end }}
+  {{ .Content }}
+</article>
+{{ end }}

@@ -1,0 +1,41 @@
+baseURL = "https://www.fm0734.com/"
+languageCode = "zh-CN"
+title = "衡阳山野志"
+defaultContentLanguage = "zh"
+
+[params]
+  subtitle = "衡阳人的户外生活指南"
+  email = "635806@gmail.com"
+  description = "徒步、骑行、露营、江边漫步 —— 衡阳人的户外生活指南，每周更新。"
+
+[menu]
+  [[menu.main]]
+    name = "首页"
+    url = "/"
+    weight = 1
+  [[menu.main]]
+    name = "徒步登山"
+    url = "/tubu-dengshan/"
+    weight = 2
+  [[menu.main]]
+    name = "骑行露营"
+    url = "/qixing-luying/"
+    weight = 3
+  [[menu.main]]
+    name = "装备评测"
+    url = "/zhuangbei-pingce/"
+    weight = 4
+  [[menu.main]]
+    name = "关于本站"
+    url = "/guanggao-toufang/"
+    weight = 5
+  [[menu.main]]
+    name = "联系我们"
+    url = "/contact/"
+    weight = 6
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[outputs]
+  home = ["HTML", "RSS"]
