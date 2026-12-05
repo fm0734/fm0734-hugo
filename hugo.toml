@@ -28,6 +28,8 @@ enableRobotsTXT = true
     bio = "衡阳人的户外生活指南"
   [params.style]
     accent = "#166534"
+  [params.footer]
+    poweredBy = false
 
 [[menus.main]]
   name = "首页"
