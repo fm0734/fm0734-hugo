@@ -1,0 +1,17 @@
+{
+  "name": "icy-ci",
+  "private": true,
+  "type": "module",
+  "description": "Code checks for CI. The theme itself has no npm dependencies.",
+  "scripts": {
+    "lint": "cd ../.. && biome ci && node tools/ci/repo-lint.mjs",
+    "test": "node --test repo-lint.test.mjs",
+    "html": "html-validate --config htmlvalidate.json \"../../exampleSite/public/**/*.html\"",
+    "lighthouse": "lhci autorun --config=lighthouserc.json; status=$?; node lighthouse-summary.mjs; exit $status"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.9",
+    "@lhci/cli": "0.16.1",
+    "html-validate": "11.22.1"
+  }
+}
