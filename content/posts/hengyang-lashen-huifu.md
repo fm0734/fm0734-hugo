@@ -87,4 +87,4 @@ description: "衡阳户外运动后怎么拉伸才有效？这篇指南讲清徒
 **问：第二天还酸痛怎么办？**  
 答：先休息、泡泡脚、保证睡眠；如果酸痛持续两三天不缓解或出现关节刺痛、肿胀，就暂停运动，必要时去医院看看。
 
-**相关阅读：**[衡阳冬天跑步怎么跑？冬季跑步装备、热身与防受伤指南](/hengyang-dongtian-paobu/)、[衡阳冬天登山穿什么？冬季登山装备、路线与安全指南](/hengyang-dongji-dengshan/)、[衡阳骑行路线推荐：湘江绿道与近郊骑行攻略](/hengyang-qixing/)、[衡阳户外装备清单：新手徒步登山必备用品](/hengyang-huwai-zhuangbei/)
+**相关阅读：**[衡阳冬天跑步怎么跑？冬季跑步装备、热身与防受伤指南](/hengyang-dongtian-paobu/)、[衡阳冬天登山穿什么？冬季登山装备、路线与安全指南](/hengyang-dongji-dengshan/)、[衡阳骑行路线推荐：湘江绿道与近郊骑行攻略](/hengyang-qixing-rumen/)、[衡阳户外装备清单：新手徒步登山必备用品](/xinshou-huwai-rumen/)
