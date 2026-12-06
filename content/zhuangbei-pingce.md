@@ -1,29 +1,22 @@
 ---
 title: "装备评测"
 date: 2026-11-02
-lastmod: 2026-11-02
+lastmod: 2026-12-06
 slug: "zhuangbei-pingce"
 description: "户外装备选购指南与实在评测：登山鞋、帐篷、骑行装备，帮你把钱花在刀刃上。"
 ---
 
 户外装备选购指南与实在评测：登山鞋、帐篷、骑行装备，帮你把钱花在刀刃上。
 
-<div class="wp-block-query card-list is-layout-flow wp-block-query-is-layout-flow">
+这个栏目不追新品，只写选购时真正要看的东西：登山鞋看防滑和保暖，帐篷看尺寸、防水和搭建难度，背包看容量和背负，冲锋衣看面料和防水，头灯看亮度、续航和防水。每篇都把参数讲成人话，新手照着挑不容易踩坑。
 
-- ## <a href="/hengyang-dongtian-wenquan/" target="_self">衡阳冬天泡温泉去哪玩？周边温泉周末出行指南：选汤、行程与注意事项</a>
+装备的顺序也重要：先鞋、再衣、后包，登山杖和头灯这类小件按需补。预算有限的时候，先把最影响体验的那一件买对，比一整套便宜货强。
 
-- ## <a href="/hengyang-dongtian-kuaizou/" target="_self">衡阳冬天快走怎么走？冬季快走速度、姿势与保暖指南</a>
+## 装备选购相关文章
 
-- ## <a href="/hengyang-dongtian-reshen/" target="_self">衡阳冬天户外运动怎么热身？运动前热身动作与防受伤指南</a>
-
-- ## <a href="/hengyang-dongri-gongyuan/" target="_self">衡阳冬日去公园怎么玩？冬季城市公园散步、晒太阳与轻运动指南</a>
-
-- ## <a href="/hengyang-dongji-tubu-rumen/" target="_self">衡阳冬季徒步新手入门指南：第一次冬天徒步怎么准备、穿什么、怎么走</a>
-
-- ## <a href="/hengyang-dongri-guanniao/" target="_self">衡阳冬日江边观鸟怎么玩？初冬观鸟地点、装备与礼仪指南</a>
-
-- ## <a href="/hengyang-dongtian-zhoumo/" target="_self">衡阳冬天周末怎么玩？冬季周末户外出行指南：保暖、路线与行程安排</a>
-
-- ## <a href="/hengyang-lashen-huifu/" target="_self">衡阳户外运动后怎么拉伸？拉伸动作、恢复方法与防受伤指南</a>
-
-</div>
+- [衡阳秋冬徒步登山鞋怎么选？新手选购防滑保暖登山鞋指南](/dengshanxie-xuangou/)
+- [衡阳冲锋衣怎么选？秋冬户外冲锋衣选购指南：面料、防水与版型一次讲清](/hengyang-chongfengyi-xuangou/)
+- [衡阳户外背包怎么选？登山背包选购指南：容量、背负与面料一次讲清](/hengyang-huwai-beibao/)
+- [衡阳户外头灯怎么选？冬季夜跑、登山露营头灯选购指南：亮度、续航与防水一次讲清](/hengyang-huwai-toudeng-xuangou/)
+- [衡阳露营帐篷怎么选？新手帐篷选购指南：尺寸、防水与搭建一次讲清](/luying-zhangpeng-xuangou/)
+- [衡阳登山杖怎么选？登山杖选购指南：材质、长度、锁扣与使用技巧一次讲清](/hengyang-dengshanzhang/)
