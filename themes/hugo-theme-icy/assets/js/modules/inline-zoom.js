@@ -1,7 +1,7 @@
 /**
  * Inline images (stickers and icons in a line of text) can be seen larger:
  * hovering with a mouse, or tapping on a touch screen, shows a small card with
- * the picture at a readable size and its alt text. The card sits above the
+ * the picture at a readable size. The card sits above the
  * image (below when there is no room), so the line itself stays readable.
  *
  * Mouse: the card follows a short hover (no flicker when the pointer only
@@ -23,7 +23,6 @@ const AUTO_CLOSE_MS = 5000;
 export function initInlineZoom() {
   let card = null;
   let picture = null;
-  let label = null;
   let current = null;
   let openedAt = 0;
   let timer = 0;
@@ -37,9 +36,7 @@ export function initInlineZoom() {
     picture = document.createElement("img");
     picture.alt = "";
     picture.decoding = "async";
-    label = document.createElement("span");
-    label.className = "inline-zoom-label";
-    card.append(picture, label);
+    card.append(picture);
     document.body.append(card);
     return card;
   };
@@ -65,8 +62,6 @@ export function initInlineZoom() {
 
     picture.src = img.currentSrc || img.src;
     picture.style.cssText = `inline-size:${width}px;block-size:${height}px`;
-    label.textContent = img.alt.trim();
-    label.hidden = !label.textContent;
 
     // Open first, then measure the card (offset sizes ignore the entry
     // scale) and place it.
@@ -138,5 +133,12 @@ export function initInlineZoom() {
   window.addEventListener("scroll", () => {
     if (current && Math.abs(window.scrollY - openedAt) > 24) hide();
   }, { passive: true });
-  window.addEventListener("resize", hide, { passive: true });
+  // A resize closes it too, but not the height-only one of a mobile browser
+  // showing or hiding its address bar.
+  let width = window.innerWidth;
+  window.addEventListener("resize", () => {
+    if (window.innerWidth === width) return;
+    width = window.innerWidth;
+    hide();
+  }, { passive: true });
 }

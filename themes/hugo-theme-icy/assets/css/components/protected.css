@@ -46,7 +46,7 @@
   }
 
   &:hover {
-    border-color: color-mix(in oklch, var(--color-text-faint) 55%, var(--color-rule));
+    border-color: color-mix(in oklab, var(--color-text-faint) 55%, var(--color-rule));
   }
 
   &:focus-visible {
@@ -57,6 +57,24 @@
 
   .protected-lock[data-state="error"] & {
     border-color: var(--color-danger);
+  }
+}
+
+@media (pointer: coarse) {
+  .protected-input {
+    font-size: var(--text-base);
+  }
+}
+
+@media (forced-colors: active) {
+  .protected-input:focus-visible {
+    border-color: Highlight;
+    outline: 2px solid Highlight;
+    outline-offset: 2px;
+  }
+
+  .protected-submit {
+    border: 1px solid ButtonBorder;
   }
 }
 
