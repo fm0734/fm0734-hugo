@@ -3,28 +3,14 @@ title: "雁城山野志"
 description: "徒步、骑行、露营、江边漫步 —— 衡阳人的户外生活指南，每周更新。"
 ---
 
-<div class="wp-block-cover alignfull" style="padding-top:80px;padding-right:24px;padding-bottom:80px;padding-left:24px;min-height:380px;aspect-ratio:unset;">
-
-<img src="/wp-content/uploads/2026/11/media-generation-hengyang-shanye-hero-bg-0-9e911d5d-3781-4851-a0f0-b618d8041f11-1024x439.webp" class="wp-block-cover__image-background wp-image-659 size-large" loading="lazy" decoding="async" data-object-fit="cover" srcset="/wp-content/uploads/2026/11/media-generation-hengyang-shanye-hero-bg-0-9e911d5d-3781-4851-a0f0-b618d8041f11-1024x439.webp 1024w, /wp-content/uploads/2026/11/media-generation-hengyang-shanye-hero-bg-0-9e911d5d-3781-4851-a0f0-b618d8041f11-300x129.webp 300w, /wp-content/uploads/2026/11/media-generation-hengyang-shanye-hero-bg-0-9e911d5d-3781-4851-a0f0-b618d8041f11-768x329.webp 768w, /wp-content/uploads/2026/11/media-generation-hengyang-shanye-hero-bg-0-9e911d5d-3781-4851-a0f0-b618d8041f11-1536x658.webp 1536w, /wp-content/uploads/2026/11/media-generation-hengyang-shanye-hero-bg-0-9e911d5d-3781-4851-a0f0-b618d8041f11-2048x878.webp 2048w" sizes="auto, (max-width: 1024px) 100vw, 1024px" width="1024" height="439" /><span class="wp-block-cover__background has-black-background-color has-background-dim-70 has-background-dim" aria-hidden="true"></span>
-
-<div class="wp-block-cover__inner-container is-layout-flow wp-block-cover-is-layout-flow">
-
-# 雁城山野志
-
-徒步、骑行、露营、江边漫步 —— 衡阳人的户外生活指南，每周更新。
-
-<div class="wp-block-buttons is-content-justification-center is-layout-flex wp-container-core-buttons-is-layout-3e41869c wp-block-buttons-is-layout-flex">
-
-<div class="wp-block-button is-style-outline is-style-outline--1">
-
-<a href="/contact/" class="wp-block-button__link wp-element-button" target="_blank" rel="noreferrer noopener">联系我们</a>
-
+<div style="position:relative;overflow:hidden;border-radius:16px;min-height:380px;display:flex;align-items:center;justify-content:center;text-align:center;padding:80px 24px;margin-bottom:30px;">
+<img src="/images/hero-xiangjiang-1280.webp" srcset="/images/hero-xiangjiang-768.webp 768w, /images/hero-xiangjiang-1280.webp 1280w, /images/hero-xiangjiang-2048.webp 2048w" sizes="100vw" width="2048" height="880" alt="清晨湘江与江边绿道" loading="eager" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;" />
+<div aria-hidden="true" style="position:absolute;inset:0;background:rgba(0,0,0,0.30);"></div>
+<div style="position:relative;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,0.45);">
+<div style="font-size:2.6rem;font-weight:700;line-height:1.2;margin-bottom:14px;">雁城山野志</div>
+<div style="font-size:1.05rem;margin-bottom:26px;">徒步、骑行、露营、江边漫步 —— 衡阳人的户外生活指南，每周更新。</div>
+<a href="/contact/" target="_blank" rel="noreferrer noopener" style="display:inline-block;color:#fff;border:1.5px solid #fff;border-radius:999px;padding:9px 30px;text-decoration:none;">联系我们</a>
 </div>
-
-</div>
-
-</div>
-
 </div>
 
 <div class="wp-block-spacer" style="height:30px" aria-hidden="true">
